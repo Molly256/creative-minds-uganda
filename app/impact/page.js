@@ -131,8 +131,8 @@ export default function ImpactPage() {
             <p className="text-[13px] mt-2 text-white font-bold">Every child we add needs food + books + uniform. We have the land. We need your hand.</p>
             <div className="grid grid-cols-3 gap-2 mt-4">
               <div className="bg-white text-[#00BFFF] rounded-lg p-2"><div className="font-black text-sm">$10</div><div className="text-[10px] font-bold">Feeds 5 / week</div></div>
-              <div className="bg-white text-[#00BFFF] rounded-lg p-2"><div className="font-black text-sm">$30</div><div className="text-[10px] font-bold">Books for 10</div></div>
-              <div className="bg-white text-[#00BFFF] rounded-lg p-2"><div className="font-black text-sm">$50</div><div className="text-[10px] font-bold">1 child / month</div></div>
+              <div className="bg-white text-[#00BFFF] rounded-lg p-2"><div className="font-black text-sm">$20</div><div className="text-[10px] font-bold">Books for 10</div></div>
+              <div className="bg-white text-[#00BFFF] rounded-lg p-2"><div className="font-black text-sm">$30</div><div className="text-[10px] font-bold">1 child / month</div></div>
             </div>
             <button onClick={() => window.open(GOFUNDME_URL)} className="w-full bg-[#00A651] text-white font-black py-3 rounded-xl text-sm mt-4">❤️ DONATE ON GOFUNDME</button>
           </div>
