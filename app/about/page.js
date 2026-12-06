@@ -50,6 +50,18 @@ export default function AboutPage() {
         <p className="text-[12px] text-black font-bold text-center mt-2">Children from Nsambya slum - where our journey began in 2024</p>
       </div>
 
+      {/* REGISTERED NGO CERTIFICATE */}
+      <div className="px-6 lg:px-20 pt-10">
+        <div className="max-w-3xl mx-auto bg-[#F6F7F9] rounded-xl p-6 shadow border text-center">
+          <h2 className="font-black text-[24px] text-[#6C3BAA]">✅ We Are A Registered NGO</h2>
+          <p className="text-black text-[14px] mt-3 leading-relaxed font-medium">Creative Minds Initiative Uganda is officially registered in Uganda.<br/>Registered Name: CREATIVE MINDS INITIATIVE LIMITED<br/><span className="font-black">Reg. No: 80047641087647</span><br/>Registered: 30 November 2026 • Kampala, Uganda</p>
+          <div className="relative w-full h-[500px] rounded-xl overflow-hidden bg-white border mt-4">
+            <Image src="/certificate.jpg" fill alt="Creative Minds Initiative Uganda - NGO Registration Certificate - Reg No 80047641087647" className="object-contain" />
+          </div>
+          <p className="text-[12px] text-black font-bold text-center mt-2">Official Registration Certificate - Creative Minds Initiative Uganda • Reg. No: 80047641087647</p>
+        </div>
+      </div>
+
       <div className="grid lg:grid-cols-2 gap-10 px-6 lg:px-20 py-14 items-center">
         <div className="relative h-[380px] rounded-xl overflow-hidden bg-gray-100 border">
           <Image src="/image9.jpg" fill alt="Nsambya children" className="object-cover" />
@@ -159,7 +171,7 @@ export default function AboutPage() {
         <Link href="/" className="inline-block bg-transparent border-2 border-white text-white px-6 py-3 rounded-lg font-black text-sm mt-4">← BACK TO HOME</Link>
       </div>
 
-      <footer className="bg-white text-black font-bold text-[11px] py-4 text-center">© 2026 Creative Minds Initiative Uganda • Founder: Ssemwogerere Edward • +256795624752 / +256753988127 • School Location: Makindye, Kipamba, Kampala Uganda • Founded 1 January 2024 • <Link href="/" className="text-[#00BFFF]">Back to Home</Link></footer>
+      <footer className="bg-white text-black font-bold text-[11px] py-4 text-center">© 2026 Creative Minds Initiative Uganda • Founder: Ssemwogerere Edward • +256795624752 / +256753988127 • School Location: Makindye, Kipamba, Kampala Uganda • Founded 1 January 2024 • Reg. No: 80047641087647 • <Link href="/" className="text-[#00BFFF]">Back to Home</Link></footer>
     </main>
   );
 }
