@@ -48,7 +48,7 @@ export default function HomePage() {
           <p className="text-white text-[15px] mt-4 leading-relaxed font-bold max-w-[500px]">
             Empowering young learners across Uganda through education, creativity, and community support.
             <br/><br/>
-            <span className="font-black">Founded 1 January 2024 by Ssemwogerere Edward in Nsambya.</span> Today we own land and run our own school in Makindye, Kipamba, Kampala Uganda - providing Education & Food for 100 children.
+            <span className="font-black">Founded 1 January 2024 by Ssemwogerere Edward in Nsambya.</span> Today we own land and run our own school in Makindye, Kipamba, Kampala Uganda - providing Education & Food for 100+ children.
           </p>
           <div className="flex gap-3 mt-6 flex-wrap">
             <button onClick={() => window.open(GOFUNDME_URL)} className="bg-[#6C3BAA] text-white px-6 py-3 rounded-lg font-black text-sm shadow">♡ DONATE NOW ON GOFUNDME</button>
@@ -84,7 +84,7 @@ export default function HomePage() {
               <div className="relative h-[120px]"><Image src="/literacy.jpg" fill alt="Literacy" className="object-cover" /></div>
               <div className="p-4">
                 <h4 className="font-black text-black text-[14px]">📚 Literacy</h4>
-                <p className="text-[12px] text-black font-medium mt-1">Reading, writing, numeracy for 100 children in Makindye, Kipamba.</p>
+                <p className="text-[12px] text-black font-medium mt-1">Reading, writing, numeracy for 100+ children in Makindye, Kipamba.</p>
               </div>
             </div>
             <div className="bg-white rounded-xl overflow-hidden shadow border">
@@ -110,7 +110,7 @@ export default function HomePage() {
           <div className="font-black text-[72px] leading-none mt-4">100+</div>
           <div className="font-bold text-[15px]">Children Reached</div>
           <div className="grid grid-cols-2 gap-4 mt-8 text-left">
-            <div className="bg-white/10 rounded-xl p-4"><div className="font-black text-2xl">100</div><div className="text-[12px] font-bold">Children in Our School</div></div>
+            <div className="bg-white/10 rounded-xl p-4"><div className="font-black text-2xl">100+</div><div className="text-[12px] font-bold">Children in Our School</div></div>
             <div className="bg-white/10 rounded-xl p-4"><div className="font-black text-2xl">Own Land</div><div className="text-[12px] font-bold">Makindye, Kipamba</div></div>
             <div className="bg-white/10 rounded-xl p-4"><div className="font-black text-2xl">2</div><div className="text-[12px] font-bold">Education & Food</div></div>
             <div className="bg-white/10 rounded-xl p-4"><div className="font-black text-2xl">2024</div><div className="text-[12px] font-bold">Founded 1 Jan</div></div>
@@ -121,8 +121,8 @@ export default function HomePage() {
       </div>
 
       <div className="bg-[#00BFFF] text-white text-center py-12 px-6">
-        <h2 className="font-black text-[26px]">Help Us Reach The Next 100 Children</h2>
-        <p className="text-[15px] mt-2 font-bold">We have land, we have 100 children, we need more classrooms, books, and food. Your $10 feeds 5 children.</p>
+        <h2 className="font-black text-[26px]">Help Us Reach The Next 100+ Children</h2>
+        <p className="text-[15px] mt-2 font-bold">We have land, we have 100+ children, we need more classrooms, books, and food. Your $10 feeds 5 children.</p>
         <div className="flex justify-center gap-3 mt-6 flex-wrap">
           <button onClick={() => window.open(GOFUNDME_URL)} className="bg-[#00A651] px-8 py-3 rounded-lg font-black text-sm">❤️ DONATE ON GOFUNDME</button>
           <button onClick={() => window.open('https://wa.me/256795624752')} className="bg-[#6C3BAA] px-6 py-3 rounded-lg font-black text-sm">DONATE: 0795624752</button>
