@@ -73,6 +73,28 @@ export default function ImpactPage() {
         </div>
       </div>
 
+      {/* GRADUATION + SWIMMING */}
+      <div className="px-6 lg:px-20 pb-4">
+        <h2 className="text-center font-black text-[28px] text-[#6C3BAA]">🎓 Top Class Graduation</h2>
+        <p className="text-center text-black font-bold text-sm mt-2">Our Top Class kids graduated in Makindye, Kipamba — proof your support is working!</p>
+        <div className="relative w-full max-w-4xl mx-auto h-[400px] rounded-xl overflow-hidden bg-gray-100 border mt-8">
+          <Image src="/grad.jpg" fill alt="Top Class Graduation - Creative Minds Initiative Uganda" className="object-cover" />
+        </div>
+        <p className="text-[12px] text-black font-bold text-center mt-2">Top Class Graduation - Makindye, Kipamba</p>
+
+        <h2 className="text-center font-black text-[28px] text-[#00BFFF] mt-14">🏊 Swimming Day - Learning & Fun</h2>
+        <p className="text-center text-black font-bold text-sm mt-2">Our children also learn swimming, confidence, and teamwork.</p>
+        <div className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto mt-8">
+          <div className="relative h-[300px] rounded-xl overflow-hidden bg-gray-100 border">
+            <Image src="/swim1.jpg" fill alt="Children swimming" className="object-cover" />
+          </div>
+          <div className="relative h-[300px] rounded-xl overflow-hidden bg-gray-100 border">
+            <Image src="/Swim2.jpg" fill alt="Children swimming day" className="object-cover" />
+          </div>
+        </div>
+        <p className="text-[12px] text-black font-bold text-center mt-2">Swimming Day - Our children learning and having fun</p>
+      </div>
+
       {/* NEW STORY - BIGGER SPACE / MORE CLASSROOMS UP TO PRIMARY 7 */}
       <div className="px-6 lg:px-20 pb-4">
         <div className="bg-[#F6F7F9] rounded-xl p-6 md:p-8 border-l-4 border-l-[#6C3BAA] shadow">
